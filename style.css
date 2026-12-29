@@ -40,4 +40,9 @@ ul.ph .m{display:block;font:400 .8rem/1.5 'IBM Plex Mono',Menlo,monospace;color:
 .card b{display:block;font:600 1.7rem/1.15 Oswald,Impact,sans-serif;color:var(--blue);margin-bottom:.4rem}
 footer{margin-top:4rem;padding:2rem 0 3rem;border-top:2px solid var(--ink);font-size:1rem;color:var(--soft)}
 footer p{max-width:46rem;margin:0 0 .6rem}
+.doc h2{margin-top:2.5rem}
+.doc h3{font:600 1.35rem/1.2 Oswald,Impact,sans-serif;margin:2rem 0 .35rem}
+.doc ul{max-width:42rem;padding-left:1.25rem}
+.doc li{margin:.35rem 0}
+code{font:400 .86em/1.5 'IBM Plex Mono',Menlo,monospace;overflow-wrap:anywhere}
 @media(max-width:44rem){ul.ph{columns:1}ol.src li{grid-template-columns:1fr}.hero{padding:1.5rem 0 2.25rem}}
